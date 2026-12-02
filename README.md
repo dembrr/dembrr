@@ -15,7 +15,7 @@ test it and deploy it.
 Before payments I did tech support at Ivideon (logs, SQL, Jira, Grafana) and worked as a client
 manager at VTB Bank.
 
-I live on Koh Samui, Thailand (UTC+7). Looking for a remote payment ops or L2 role, and I take
+I live in Phuket, Thailand (UTC+7). Looking for a remote payment ops or L2 role, and I take
 small freelance jobs too.
 
 ## What I take on
