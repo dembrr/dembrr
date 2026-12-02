@@ -2,10 +2,11 @@
 
 I write Python tools, Telegram bots and Google Sheets automations.
 
-Before this I worked in payments operations at fintech, iGaming and crypto exchange companies:
-L2 support, checking payments and on-chain transactions, reconciling PSP exports against the back office,
-KYC/AML checks, escalations in Jira. A lot of that work was done by hand in spreadsheets.
-Now I build the small tools that do it instead.
+Before this I worked in payment operations. In the finance team of an online casino (L2) I handled
+problem deposits and withdrawals, cases with payment providers, KYC/AML checks and payment discrepancies.
+At a crypto exchange service I processed crypto payments and checked transactions on-chain.
+Before that, tech support at Ivideon (logs, SQL, Jira, Grafana) and a client manager role at VTB Bank.
+A lot of that work was done by hand. Now I build the small tools that do it instead.
 
 Koh Samui, Thailand (UTC+7). Open to freelance tasks and part-time contracts.
 
@@ -25,6 +26,12 @@ and no secrets in the code. I deploy and check it myself before handing it over.
 
 ## Projects
 
+**Portfolio demos** (synthetic data):
+
+| Repo | What it is |
+|---|---|
+| [reconcile-csv](https://github.com/dembrr/reconcile-csv) | Reconciles a PSP export against a back-office export: missing payments, wrong amounts, duplicates. CSV/XLSX report (Python) |
+
 **Things I built for myself** (macOS, open source):
 
 | Repo | What it is |
@@ -34,7 +41,7 @@ and no secrets in the code. I deploy and check it myself before handing it over.
 | [qorsar](https://github.com/dembrr/qorsar) | Quick Markdown notes on a global hotkey (Swift) |
 | [claude-limits](https://github.com/dembrr/claude-limits) | Shows Claude usage limits in the menu bar (Swift, one file) |
 
-Portfolio demos for payments ops and automation are on the way.
+More demos (Google Sheets automation, Telegram bot) are on the way.
 
 ## Contact
 
