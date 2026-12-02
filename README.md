@@ -31,6 +31,8 @@ and no secrets in the code. I deploy and check it myself before handing it over.
 | Repo | What it is |
 |---|---|
 | [reconcile-csv](https://github.com/dembrr/reconcile-csv) | Reconciles a PSP export against a back-office export: missing payments, wrong amounts, duplicates. CSV/XLSX report (Python) |
+| [sheets-automation](https://github.com/dembrr/sheets-automation) | Google Apps Script: personalised emails with Drive attachments from a sheet, per-row statuses, daily report |
+| [tg-leads-bot](https://github.com/dembrr/tg-leads-bot) | Telegram bot that collects leads into Google Sheets or SQLite and notifies an admin. aiogram 3, Docker Compose, runs on my VPS |
 
 **Things I built for myself** (macOS, open source):
 
@@ -40,8 +42,6 @@ and no secrets in the code. I deploy and check it myself before handing it over.
 | [quasar](https://github.com/dembrr/quasar) | Clipboard history that masks API keys, cards and passwords and never writes them to disk (Tauri 2 + Rust) |
 | [qorsar](https://github.com/dembrr/qorsar) | Quick Markdown notes on a global hotkey (Swift) |
 | [claude-limits](https://github.com/dembrr/claude-limits) | Shows Claude usage limits in the menu bar (Swift, one file) |
-
-More demos (Google Sheets automation, Telegram bot) are on the way.
 
 ## Contact
 
