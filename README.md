@@ -1,56 +1,41 @@
 # Ilia Dembrovskii
 
-About two years in payment operations. First a crypto exchange service, where I processed crypto
-payments and checked transactions on-chain. Then the finance team of an international online platform (L2):
-stuck deposits and withdrawals, cases with payment providers, KYC/AML checks, payments that
-didn't match the back office.
+**Building with AI. Exploring technology. Sharing discoveries.**
 
-Most of it was manual work. Now I write scripts and bots for this kind of thing.
-[reconcile-csv](https://github.com/dembrr/reconcile-csv), for example, does the PSP vs back office
-check I used to do by hand.
+I make software together with AI agents and try new technology to see what it can do. Most of what I build starts as something I want to use myself.
 
-I write code with Claude Code and Codex. I decide what gets built and how, read what they write,
-test it and deploy it.
+## Currently
 
-Before payments I did tech support at Ivideon (logs, SQL, Jira, Grafana) and worked as a client
-manager at VTB Bank.
-
-(UTC+7). Looking for a remote payment ops or L2 role, and I take
-small freelance jobs too.
-
-## What I take on
-
-- Python scripts and CLIs: CSV/XLSX processing, reconciliations, parsers, API integrations
-- Google Sheets and Apps Script: mailings, scheduled reports, data sync
-- Telegram bots in Docker, running on my own server
-- Small macOS menu bar apps (Swift, Tauri + Rust), mostly for myself
-
-## How I work
-
-Every project comes with a README that says how to run it. Secrets stay out of the code.
-I deploy and check things myself before I hand them over.
-
-**Stack:** Python, TypeScript, Apps Script, Swift · Docker, Linux VPS, Caddy · Git, GitHub · Claude Code, Codex
+- [Frame](https://github.com/dembrr/frame), a native macOS screenshot app, in progress
+- AI agents, MCP and Skills in everyday work
+- Writing about what I build and find as dembr
 
 ## Projects
 
-**Demos** (made-up data):
+- **[frame](https://github.com/dembrr/frame)**: native macOS screenshot utility
+- **[quasar](https://github.com/dembrr/quasar)**: clipboard history for the menu bar that hides the passwords, API keys and card numbers it recognises and keeps them off disk
+- **[pulsar](https://github.com/dembrr/pulsar)**: menu bar system monitor for CPU, temperature, memory, disk and network
+- **[qorsar](https://github.com/dembrr/qorsar)**: quick Markdown notes on a global hotkey
+- **[claude-limits](https://github.com/dembrr/claude-limits)**: Claude usage limits in the menu bar
 
-| Repo | What it is |
-|---|---|
-| [reconcile-csv](https://github.com/dembrr/reconcile-csv) | Reconciles a PSP export against a back-office export: missing payments, wrong amounts, duplicates. CSV/XLSX report (Python) |
-| [tg-leads-bot](https://github.com/dembrr/tg-leads-bot) | Telegram bot that collects leads into Google Sheets or SQLite and notifies an admin. aiogram 3, Docker Compose, runs on my VPS |
-| [sheets-automation](https://github.com/dembrr/sheets-automation) | Google Apps Script: personalised emails with Drive attachments from a sheet, per-row statuses, daily report |
+Website concepts live at [demos.dembr.dev](https://demos.dembr.dev), and all my projects at [dembr.dev](https://dembr.dev).
 
-**Things I built and use myself:**
+### Demos
 
-| Repo | What it is |
-|---|---|
-| [quasar](https://github.com/dembrr/quasar) | macOS clipboard history that masks API keys, cards and passwords and never writes them to disk (Tauri 2 + Rust) |
-| [pulsar](https://github.com/dembrr/pulsar) | System monitor for the menu bar: CPU, temperature, RAM, disk, network (Tauri 2 + Rust) |
-| [qorsar](https://github.com/dembrr/qorsar) | Quick Markdown notes on a global hotkey (Swift) |
-| [claude-limits](https://github.com/dembrr/claude-limits) | Claude usage limits in the menu bar (Swift, one file) |
+Built on made-up data to show how they work.
 
-## Contact
+- **[reconcile-csv](https://github.com/dembrr/reconcile-csv)**: checks a payment provider export against a back-office export for missing payments, wrong amounts and duplicates
+- **[tg-leads-bot](https://github.com/dembrr/tg-leads-bot)**: Telegram bot that collects leads into a spreadsheet and notifies an admin
+- **[sheets-automation](https://github.com/dembrr/sheets-automation)**: Google Apps Script that sends personalised emails with attachments from a sheet, plus a daily report
 
-ilushadembr@gmail.com
+## How I build
+
+I build software with Claude Code and Codex, focusing on ideas, product design, functionality, testing and iteration.
+
+## Background
+
+About two years in payment operations: first a crypto exchange service, then the L2 finance team of an international online platform, working on stuck transactions, payment provider cases and reconciliations. reconcile-csv automates a check I used to do by hand. Before that, technical support at Ivideon and client management at VTB Bank.
+
+## Elsewhere
+
+[dembr.dev](https://dembr.dev) · [LinkedIn](https://www.linkedin.com/in/ilia-dembrovskii-dev/) · hi@dembr.dev
